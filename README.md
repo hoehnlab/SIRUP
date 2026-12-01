@@ -16,15 +16,17 @@ SIRUP covers three stages:
 3. **Analyze and visualize.** Draw tissue regions, measure clonal dominance and
    diversity, test spatial patterns, and show lineage trees on the tissue.
 
+:globe_with_meridians: [SIRUP website](https://spairr-sirup.readthedocs.io/en/latest/)
+
 ## Citation
 
 Melton, H.J., Vaidya, C.M., Panda, A., Fielding, J.J., Sergison, E., Kolling, F.W., O'Connor, K.C., Hoehn, K.B (2026). *SIRUP, a toolkit for spatial B and T cell receptor repertoires, reveals differences between normal and ectopic germinal centers in myasthenia gravis.* bioRxiv. doi: 10.64898/2026.11.28.768937. https://doi.org/10.64898/2026.11.28.768937.
 
 ## Getting started
 
-Start with the [get-started guide](https://spairr-sirup.readthedocs.io). It shows how to
-build the SIRUP object and a few plots and analyses. The full documentation is at
-<https://spairr-sirup.readthedocs.io>.
+Start with the [get-started guide](https://spairr-sirup.readthedocs.io). This shows how to
+build SIRUP objects and make a few plots and run simple analyses. The full documentation 
+can be found at <https://spairr-sirup.readthedocs.io>.
 
 
 ## Install SIRUP and dependencies
