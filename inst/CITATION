@@ -13,9 +13,10 @@ bibentry(
   ),
   journal = "bioRxiv",
   year = "2026",
+  doi = "10.64898/2026.11.28.768937",
   textVersion = paste(
-    "Melton HJ, Vaidya CM, Panda A, Fielding JJ, Sergison E, Kolling FW, O'Connor KC, Hoehn KB.",
-    "SIRUP, a toolkit for spatial B and T cell receptor repertoires, reveals differences",
-    "between normal and ectopic germinal centers in myasthenia gravis. bioRxiv."
+    "Melton, H.J., Vaidya, C.M., Panda, A., Fielding, J.J., Sergison, E., Kolling, F.W., O'Connor, K.C., Hoehn, K.B. (2026).",
+    "SIRUP, a toolkit for spatial B and T cell receptor repertoires, reveals differences between normal and ectopic germinal centers in myasthenia gravis.",
+    "bioRxiv. doi: 10.64898/2026.11.28.768937. https://doi.org/10.64898/2026.11.28.768937"
   )
 )

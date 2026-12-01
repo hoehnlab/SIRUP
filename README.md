@@ -20,7 +20,7 @@ SIRUP covers three stages:
 
 ## Citation
 
-Melton, H.J., Vaidya, C.M., Panda, A., Fielding, J.J., Sergison, E., Kolling, F.W., O'Connor, K.C., Hoehn, K.B (2026). *SIRUP, a toolkit for spatial B and T cell receptor repertoires, reveals differences between normal and ectopic germinal centers in myasthenia gravis.* bioRxiv. doi: 10.64898/2026.11.28.768937. https://doi.org/10.64898/2026.11.28.768937.
+Melton, H.J., Vaidya, C.M., Panda, A., Fielding, J.J., Sergison, E., Kolling, F.W., O'Connor, K.C., Hoehn, K.B. (2026). *SIRUP, a toolkit for spatial B and T cell receptor repertoires, reveals differences between normal and ectopic germinal centers in myasthenia gravis.* bioRxiv. doi: 10.64898/2026.11.28.768937. https://doi.org/10.64898/2026.11.28.768937.
 
 ## Getting started
 
